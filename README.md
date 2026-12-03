@@ -39,7 +39,4 @@ Final Bill = (Base Bill - Discount) + Driver Fee (if driver needed)
 Lists, loops, conditionals, input validation, string formatting, constants
 
 ## Team
-Onkar (SCFU426025), Arnav (SCFU426005), Shivraj (SCFU426006), Janhavi (SCFU426004) 
-Author
-
-Your Name
+Onkar (SCFU426025), Arnav (SCFU426005), Shivraj (SCFU426006), Janhavi (SCFU426004)
